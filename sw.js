@@ -1,5 +1,5 @@
 // Service worker Aplikasi Kasir: membuat aplikasi tetap bisa dibuka tanpa internet
-const CACHE = 'kasir-v6-final';
+const CACHE = 'kasir-v6-online';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
